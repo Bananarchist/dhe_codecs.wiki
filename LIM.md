@@ -51,6 +51,9 @@ Pseudocode:
             copy palette[tile] to image 
             seek backward (0x1000)
 
+An example of a constructed image, with tiles and segments outlined:
+
+![LIM Image Construction Example](http://lacrimacastle.net/images/0308ac.png)
 ## Pixel Data
 Pixel data is stored as byte references into the palette, and grouped into 16x8 tiles. To read a tile, read sixteen bytes into an array, then the next sixteen bytes and so on, eight times, for a total of 128 bytes and a 16x8 tile. Then one has to seek 0xF80 bytes ahead to get the bottom half of the tile, which is read in the same manner, thus creating a 16x16 pixel tile. 
 
