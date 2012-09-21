@@ -1,0 +1,1 @@
+Image format used in a number of Sting! PSP games.
