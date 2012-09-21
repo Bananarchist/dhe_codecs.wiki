@@ -1,0 +1,1 @@
+Modeling format used in Gungnir. Also found in Final Fantasy Dissidia and some other PSP games.
