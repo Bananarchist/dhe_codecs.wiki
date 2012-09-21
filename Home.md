@@ -3,8 +3,8 @@ The purpose of this wiki is primarily to document file formats so that decoding 
 
 # File Formats
 ## Archive Formats
-* [AFS](AFS)
-* [DAR](DAR)
+* [AFS](wiki/AFS)
+* [DAR](wiki/DAR)
 * [GMP](GMP)
 * [PTG](PTG)
 
