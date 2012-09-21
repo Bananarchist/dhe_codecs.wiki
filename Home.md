@@ -5,17 +5,17 @@ The purpose of this wiki is primarily to document file formats so that decoding 
 ## Archive Formats
 * [AFS](wiki/AFS)
 * [DAR](wiki/DAR)
-* [GMP](GMP)
-* [PTG](PTG)
+* [GMP](wiki/GMP)
+* [PTG](wiki/PTG)
 
 ## Image Formats
-* [GIM](GIM)
-* [LIM](LIM)
-* [PTX](PTX)
-* [TPL](TPL)
+* [GIM](wiki/GIM)
+* [LIM](wiki/LIM)
+* [PTX](wiki/PTX)
+* [TPL](wiki/TPL)
 
 ## Model Formats
-* [GMO](GMO)
+* [GMO](wiki/GMO)
 
 ## Audio Formats
 
