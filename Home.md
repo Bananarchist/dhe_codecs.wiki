@@ -11,6 +11,7 @@ The purpose of this wiki is primarily to document file formats so that decoding 
 ## Image Formats
 * [GIM](wiki/GIM)
 * [LIM](wiki/LIM)
+* [PTA](wiki/PTA)
 * [PTX](wiki/PTX)
 * [TPL](wiki/TPL)
 
@@ -18,5 +19,8 @@ The purpose of this wiki is primarily to document file formats so that decoding 
 * [GMO](wiki/GMO)
 
 ## Audio Formats
+* [SPA](wiki/SPA)
 
-## Misc Formats
+## Miscellaneous and Unidentified Formats
+* [EXT](wiki/EXT)
+* [IGP](wiki/IGP)
