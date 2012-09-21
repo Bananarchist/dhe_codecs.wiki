@@ -1,0 +1,1 @@
+Sprite format used in Riviera for the PSP
