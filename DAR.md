@@ -1,7 +1,7 @@
 The DAR file format is a container format.
 
 # Structure
-The DAR file format consists of a 16 byte header, followed by a set of null-terminated filename strings, then a set of 16 byte file descriptors, and then the files themselves.
+The DAR file format consists of a 16 byte header, followed by a set of null-terminated filename strings, then a set of 16 byte file descriptors, and then the files themselves. Filenames preserve paths. As an example, in the US release of Gungnir, in ini.dar, there are filenames prefixed with 'px/' indicating they are in the 'px' directory.
 
 ## Header
     0x00-0x03: File count
