@@ -19,3 +19,31 @@ There will be exactly as many of these as the File count entry in the Header say
 
 ### Compression
 All compressed files thus far encountered in DAR archives are compressed using zlib and easily decompressed using the same library.
+
+# DAR_File
+The DAR_File python class has three functioning methods and a constructor.
+
+### __init__
+Keyword arguments:
+
+    file: object created with open() command, in rb mode.
+    filename: a string representing the path to a DAR file, will be opened in __init__ using open()
+
+### info()
+Returns a formatted string containing information on the DAR file and contained files.
+
+### extractFile()
+Arguments:
+
+    fileindex: the index of the file, as determined by the listing order in the DAR container
+
+Keyword Arguments:
+
+    initialindex: the starting index, defaults to zero, useful only for minimal translation between UI and code
+    directory: where to output the file to, defaults to CWD, will still generate relative path if necessary
+
+### extractFiles()
+Iterates through each file in DAR container, calling extractFile() for each one.
+Keyword Arguments:
+
+    directory: directory to output to, defaults to a directory in the CWD named after the DAR file 
