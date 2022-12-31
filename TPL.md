@@ -1,4 +1,4 @@
-The TPL file format stores texture data as well as sprite sheet information.
+The TPL file format stores texture data as well as sprite sheet information. Because there is no magic number associated with this, or strong section identifiers, it is hard to pull these out of non-indexed/unlabeled archives.
 
 ## File Header
 ```
