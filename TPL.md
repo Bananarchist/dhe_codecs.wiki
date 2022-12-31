@@ -1,6 +1,6 @@
 The TPL file format stores texture data as well as sprite sheet information.
 
-## Header
+## File Header
 ```
 00-03    Texture count (TC)
 04-07    Texture header offset
